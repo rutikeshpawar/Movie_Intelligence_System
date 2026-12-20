@@ -1,0 +1,22 @@
+test_silent_exit_is_restarted_and_stop_does_not_restart (test_launcher.LauncherTests.test_silent_exit_is_restarted_and_stop_does_not_restart) ... ok
+test_artifacts_match (test_project.ProjectTests.test_artifacts_match) ... ok
+test_examples_and_empty_input (test_project.ProjectTests.test_examples_and_empty_input) ... ok
+test_inference_parity (test_project.ProjectTests.test_inference_parity) ... ok
+test_labels_and_split (test_project.ProjectTests.test_labels_and_split) ... ok
+test_original_vectorizer_reconstruction (test_project.ProjectTests.test_original_vectorizer_reconstruction) ... ok
+test_preprocessing (test_project.ProjectTests.test_preprocessing) ... ok
+test_recommendations (test_project.ProjectTests.test_recommendations) ... ok
+test_saved_holdout_evaluation (test_project.ProjectTests.test_saved_holdout_evaluation) ... ok
+test_validation_thresholds (test_project.ProjectTests.test_validation_thresholds) ... ok
+test_dashboard_and_health (test_web.WebTests.test_dashboard_and_health) ... ok
+test_dataset_copy_on_write_safe (test_web.WebTests.test_dataset_copy_on_write_safe) ... ok
+test_index_and_static_assets (test_web.WebTests.test_index_and_static_assets) ... ok
+test_predict (test_web.WebTests.test_predict) ... ok
+test_recommend (test_web.WebTests.test_recommend) ... ok
+test_reports_and_downloads (test_web.WebTests.test_reports_and_downloads) ... ok
+test_search (test_web.WebTests.test_search) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 26.857s
+
+OK

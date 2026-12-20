@@ -1,0 +1,6 @@
+Model,Hamming Loss,Subset Accuracy,Micro Precision,Micro Recall,Micro F1,Macro F1
+Genre-specific Model,0.1007,0.1026,0.5875,0.7354,0.6532,0.4927
+SVM Model,0.1249,0.0607,0.5114,0.7196,0.5979,0.5286
+Weighted DNN,0.1293,0.0764,0.4993,0.7021,0.5836,0.485
+DNN,0.1926,0.0178,0.3694,0.6976,0.4831,0.4152
+Capped-Weight DNN,0.2165,0.0,0.3339,0.6822,0.4484,0.3861

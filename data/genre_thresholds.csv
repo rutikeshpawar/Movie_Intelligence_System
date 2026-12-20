@@ -1,0 +1,21 @@
+Genre,Threshold
+action,0.25
+adventure,0.2
+animation,0.1
+comedy,0.35
+crime,0.2
+documentary,0.1
+drama,0.4
+family,0.15
+fantasy,0.15
+foreign,0.1
+history,0.1
+horror,0.15
+music,0.1
+mystery,0.15
+romance,0.25
+science fiction,0.15
+thriller,0.25
+tv movie,0.1
+war,0.15
+western,0.1

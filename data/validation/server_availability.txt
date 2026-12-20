@@ -1,0 +1,7 @@
+Local server availability test (Python 3.12):
+- Started launcher and verified the dashboard API returned all 4,803 movies.
+- Forced the application worker to terminate unexpectedly.
+- Confirmed that the launcher restarted the worker with a new process ID.
+- Verified that the dashboard API responded after recovery.
+- Sent an intentional shutdown signal to the launcher and verified that both processes stopped.
+- Automated lifecycle tests also cover a worker exiting silently with status zero.

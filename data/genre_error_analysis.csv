@@ -1,0 +1,21 @@
+Genre,True Positives,False Positives,False Negatives,Total Errors
+drama,388,218,61,279
+comedy,242,159,84,243
+thriller,237,180,41,221
+action,205,138,34,172
+adventure,122,118,42,160
+romance,108,83,56,139
+crime,104,62,58,120
+family,76,82,23,105
+fantasy,45,38,56,94
+mystery,25,25,47,72
+horror,95,51,18,69
+science fiction,84,39,30,69
+history,17,33,14,47
+animation,25,28,16,44
+music,23,10,14,24
+war,15,6,17,23
+documentary,0,2,20,22
+western,1,0,16,16
+foreign,0,0,5,5
+tv movie,0,0,0,0
