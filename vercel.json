@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "tmdb/web.py": {
+      "maxDuration": 300,
+      "includeFiles": "{.nltk_data/**,templates/**,static/**,data/**,*.pkl,tmdb_5000_movies.csv}",
+      "excludeFiles": "{docs/**,tests/**,logs/**,runs/**,*.ipynb,tmdb_5000_credits.csv}"
+    }
+  }
+}
